@@ -1,8 +1,8 @@
 ---
 title: "🤖 Grok Bot en Cuenca: de asistentes de IA a equipos de IA"
 description: "Lo que aprendí en \"Meet your new AI teammates\": un bot coordinador con especialistas, skills, rutinas y una tienda de paja toquilla armada en vivo por un equipo de bots."
-pubDate: "Dec 22 2026"
-updatedDate: "Dec 22 2026"
+pubDate: "Dec 04 2026"
+updatedDate: "Dec 04 2026"
 heroImage: "/blogs/grok-bot-cuenca-portada.webp"
 badge: "IA"
 tags: ["IA","Agentes","Grok Bot","Automatizaciones","Multiagente","Cuenca","Comunidad Tech","Charlas"]
@@ -64,7 +64,7 @@ Si eres de Cuenca, ya lo notaste: los cuatro especialistas llevan los nombres de
 3. **Diseñar un mini equipo:** un coordinador y 2 o 3 especialistas con roles bien delimitados.
 4. **Explorar el Marketplace de bots** antes de construir desde cero.
 
-Las aprobaciones son un tema al que ya le di vueltas en mi charla [Del chatbot al agente](/blog/devfest-cuenca-2026-del-chatbot-al-agente): un agente útil es el que actúa con permiso y con respaldo.
+Sobre las aprobaciones hablo más en mi charla [Del chatbot al agente](/blog/devfest-cuenca-2026-del-chatbot-al-agente): un agente útil es el que actúa con permiso y con respaldo.
 
 ## Para cerrar
 
