@@ -109,6 +109,11 @@ Desarrollo Back-end y Front-end de soluciones de tarjetas de crédito y banca vi
 - **Udemy:** Máster en JavaScript · 2020
 - **EDteam:** Git, CSS avanzado, Flexbox y Grid, Diseño UI, Bootstrap 5, entre otros · 2020–2022
 
+## Charlas como speaker
+
+- **Del chatbot al agente: cómo una IA aprende a usar herramientas** — DevFest Cuenca 2026 (GDG Cuenca) · Diciembre 2026
+- **Menos vibe coding, más specs: creando una app Link in Bio con Kiro** — AWS Student Community Day Cuenca · Noviembre 2026
+
 ## Reconocimientos
 
 - **Agente Ágil** del equipo Medios de Pago – Procesamiento — Banco del Austro · 2026

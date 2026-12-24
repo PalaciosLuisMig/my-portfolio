@@ -146,6 +146,18 @@ export const EDUCATIONS = [
     priority: 2,
   },
   {
+    educational_center: "DevFest Cuenca 2026 · GDG Cuenca",
+    specialty: "Del chatbot al agente: cómo una IA aprende a usar herramientas",
+    date: "Diciembre 2026",
+    image: "/education/devfest-cuenca-speaker.webp",
+    certificate: "",
+    country: "Ecuador",
+    modality: "Presencial",
+    type: "speaker",
+    url: "/blog/devfest-cuenca-2026-del-chatbot-al-agente",
+    priority: 2,
+  },
+  {
     educational_center: "AWS Student Community Day Cuenca",
     specialty: "Menos vibe coding, más specs: creando una app Link in Bio con Kiro",
     date: "Noviembre 2026",
