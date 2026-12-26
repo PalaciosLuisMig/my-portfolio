@@ -521,15 +521,7 @@ const eduModals = eduItems.filter((i) => i.certificate);
   </style>
 
   <script>
-    // Abre el modal del diploma correspondiente al hacer clic en una tarjeta sin URL externa.
-    document.querySelectorAll<HTMLElement>("[data-modal]").forEach((el) => {
-      el.addEventListener("click", () => {
-        const id = el.getAttribute("data-modal");
-        if (!id) return;
-        const dialog = document.getElementById(id) as HTMLDialogElement | null;
-        dialog?.showModal();
-      });
-    });
+    import "@lib/diploma_modal";
   </script>
 
   <!-- ============ ULTIMOS POSTS ============ -->
