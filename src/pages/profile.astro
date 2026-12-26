@@ -383,6 +383,8 @@ const SECTIONS = [
 </style>
 
 <script>
+  import "@lib/diploma_modal";
+
   document.addEventListener("astro:page-load", () => {
     // Descarga del CV
     const btnDownload = document.getElementById("btn-download-profile");
@@ -395,16 +397,6 @@ const SECTIONS = [
         link.click();
       });
     }
-
-    // Abrir modal del diploma
-    document.querySelectorAll<HTMLElement>("[data-modal]").forEach((el) => {
-      el.addEventListener("click", () => {
-        const id = el.getAttribute("data-modal");
-        if (!id) return;
-        const dialog = document.getElementById(id) as HTMLDialogElement | null;
-        dialog?.showModal();
-      });
-    });
 
     // Resaltar la seccion activa en el nav sticky segun el scroll.
     const navLinks = Array.from(document.querySelectorAll<HTMLElement>(".nav-link"));
