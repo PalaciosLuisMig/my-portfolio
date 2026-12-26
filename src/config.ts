@@ -158,6 +158,18 @@ export const EDUCATIONS = [
     priority: 2,
   },
   {
+    educational_center: "Grok Bot Cuenca",
+    specialty: "Meet your new AI teammates",
+    date: "Diciembre 2026",
+    image: "/education/grok-bot-cuenca.webp",
+    certificate: "",
+    country: "Ecuador",
+    modality: "Presencial",
+    type: "participate",
+    url: "/blog/grok-bot-en-cuenca-de-asistentes-de-ia-a-equipos-de-ia",
+    priority: 2,
+  },
+  {
     educational_center: "AWS Student Community Day Cuenca",
     specialty: "Menos vibe coding, más specs: creando una app Link in Bio con Kiro",
     date: "Noviembre 2026",
@@ -671,7 +683,7 @@ export const RECOGNITIONSANDAWARDS = [
   },
   {
     title:
-      "Mejor graduado de la Carrera de Ingeniería de Sistemas de la promosión 2020",
+      "Mejor graduado de la Carrera de Ingeniería de Sistemas de la promoción 2020",
     center: "Universidad Católica de Cuenca",
     expedition_date: "12 de febrero de 2020",
     description:
