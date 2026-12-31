@@ -192,5 +192,23 @@ const SHARE_LINKS = [
       toast?.classList.remove("hidden");
       setTimeout(() => toast?.classList.add("hidden"), 2000);
     });
+
+    // Botones opcionales dentro de un post: copian el bloque de codigo indicado.
+    document.querySelectorAll<HTMLButtonElement>("[data-copy-target]").forEach((copyBtn) => {
+      const label = copyBtn.textContent;
+      copyBtn.addEventListener("click", async () => {
+        const code = document.getElementById(copyBtn.dataset.copyTarget ?? "")?.querySelector("pre");
+        if (!code) return;
+        try {
+          await navigator.clipboard.writeText((code.textContent ?? "").trim());
+          copyBtn.textContent = "¡Copiado!";
+        } catch {
+          // Algunos navegadores integrados bloquean el portapapeles: se deja el texto seleccionado.
+          window.getSelection()?.selectAllChildren(code);
+          copyBtn.textContent = "Texto seleccionado: cópialo";
+        }
+        setTimeout(() => (copyBtn.textContent = label), 2500);
+      });
+    });
   });
 </script>
