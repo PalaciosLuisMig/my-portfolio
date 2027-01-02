@@ -97,7 +97,7 @@ const SOCIALS = [
         <Icon name="lucide:map-pin" size={14} />Cuenca, Ecuador
       </p>
       <p class="flex items-center gap-1.5">
-        Hecho con <Icon name="lucide:heart" size={14} class="text-primary" /> · {currentYear} © Luis Palacios
+        Hecho con <Icon name="lucide:heart" size={14} class="text-primary" /> <span>· <span id="footerYear">{currentYear}</span> © Luis Palacios</span>
       </p>
     </div>
   </div>
@@ -113,6 +113,10 @@ const SOCIALS = [
 
 <script>
   document.addEventListener("astro:page-load", () => {
+    // Blog y proyectos son estáticos: sin esto conservan el año del último despliegue.
+    const year = document.getElementById("footerYear");
+    if (year) year.textContent = String(new Date().getFullYear());
+
     const toast = document.getElementById("altEmailCopyFooter");
     const btnCopy = document.getElementById("btnEmailCopyFooter");
     btnCopy?.addEventListener("click", () => {
